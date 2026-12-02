@@ -17,11 +17,15 @@ def roc_curve(y_true: list, y_score: list) -> dict:
     thresholds = [np.inf]
 
     for i, y in enumerate(y_score):
-        if y not in thresholds:
-            thresholds.append(y)
-        else:
-            tpr.pop()
-            fpr.pop()
+        #if y not in thresholds:
+         #   thresholds.append(y)
+        #else:
+         #   tpr.pop()
+          #  fpr.pop()
+        if i < len(y_score) - 1:
+            if y_score[i+1] == y:
+                continue
+        thresholds.append(y)
         pred_pos = y_true[:i+1]
         pred_neg = y_true[i+1:]
         tp = np.count_nonzero(pred_pos)
