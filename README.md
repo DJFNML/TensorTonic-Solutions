@@ -96,6 +96,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Forget Gate](https://www.tensortonic.com/research/lstm/lstm-forget-gate?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement an LSTM forget gate by combining the previous hidden state and current input with a sigmoid projection. |
 | [Input Gate](https://www.tensortonic.com/research/lstm/lstm-input-gate?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the LSTM input gate and candidate activation that control new information written to the cell state. |
 | [Output Gate](https://www.tensortonic.com/research/lstm/lstm-output-gate?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the LSTM output gate and expose the current hidden state from the updated cell memory. |
+| [Forward Through Sequence](https://www.tensortonic.com/research/rnn/rnn-forward-sequence?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vanilla RNN forward pass that updates and returns hidden states across every sequence time step. |
 | [Vanishing Gradients](https://www.tensortonic.com/research/rnn/rnn-vanishing-gradients?utm_source=github&utm_medium=community&utm_campaign=solutions) | Simulate vanishing or exploding RNN gradients by repeatedly applying the hidden matrix's spectral norm. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/ndylang?utm_source=github&utm_medium=community&utm_campaign=solutions)
